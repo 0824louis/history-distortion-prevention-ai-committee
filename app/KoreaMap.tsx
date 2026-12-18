@@ -30,6 +30,7 @@ export default function KoreaMap({ caseId, onSelect }: { caseId: string; onSelec
     <figure className="map">
       <svg
         viewBox={`0 0 ${MAP_VIEW.width} ${MAP_VIEW.height}`}
+        preserveAspectRatio="xMidYMid slice"
         role="img"
         aria-label={`한반도와 주변 지역 백지도. 선택한 사건 위치: ${current.region}`}
       >

@@ -419,8 +419,9 @@ input[type="text"]:focus { border-color: var(--persona); background: #fff; box-s
   .side .pick.persona { padding: 6px 10px; gap: 2px; }
   .side .pick.persona .avatar { width: 34px; height: 34px; }
   .panel { height: auto; min-height: 0; align-self: stretch; }
-  .map { height: 100%; min-height: 0; }
+  .map { height: 100%; min-height: 0; align-self: stretch; }
   .map svg { flex: 1; min-height: 0; max-height: none; }
+  .cases-body { grid-template-columns: minmax(180px, 0.62fr) 1fr; }
 }
 
 /* 모바일 */
@@ -435,7 +436,7 @@ input[type="text"]:focus { border-color: var(--persona); background: #fff; box-s
   .side .pick.persona small { display: block; }
   .panel { height: 78vh; }
   .hero h1 { font-size: 22px; }
-  .map svg { max-height: 360px; }
+  .map svg { width: auto; height: 360px; max-width: 100%; aspect-ratio: 914 / 1150; max-height: 360px; }
   .reply { max-width: 100%; }
   .src { grid-template-columns: auto 1fr; }
   .src-go { display: none; }
